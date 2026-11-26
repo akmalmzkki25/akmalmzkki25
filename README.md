@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Hi there, I'm Akmal Muzakki Bakir
+# Akmal Muzakki Bakir
 
-### Full-Stack AI Native Engineer · Data Scientist · Summa Cum Laude
+Full-stack AI engineer · Data scientist
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-akmalmzkki25.github.io-0052CC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akmalmzkki25.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akmalmb-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akmalmb/)
@@ -13,20 +13,27 @@
 
 ---
 
-### 👨‍💻 About Me
+### About
 
-I am a **Full-Stack AI Native Engineer** and **Data Science graduate from Telkom University** (*Summa Cum Laude, GPA 3.91/4.00 · 1st Outstanding Student*). 
+I build AI software and ship it to real users. Most of my recent work is agents: multi-agent systems on Mastra, LangChain and MCP, and a WhatsApp assistant that talks to clinic patients. I also pre-train and fine-tune language models, including TOBA, which I wrote from scratch in PyTorch.
 
-Experienced in architecting and delivering end-to-end AI applications, multimodal systems, agentic workflows, and scalable distributed architectures:
-- 🤖 **Agentic & Generative AI**: Engineering production multi-agent systems (Mastra, LangChain, MCP), custom LLM pre-training/fine-tuning (TOBA), and multimodal media generation.
-- 🏥 **Healthcare & Enterprise Systems**: Architected **MahvaBridge** (end-to-end clinic operations ERP & WhatsApp AI clinical agent for live patients) and **SPLASHBot** (macroeconomic intelligence platform at Astra International).
-- 🏆 **Competitions & Speaking**: GEMASTIK Data Mining Bronze Medalist, Top 5 Bangkit Academy Capstone, and active technical speaker/mentor in AI & Data Science communities.
+I studied Data Science at Telkom University and graduated summa cum laude with a 3.91/4.00 GPA. I also give talks and mentor people in AI and data science communities.
 
 ---
 
-### 🛠️ Tech Stack & Expertise
+### Projects
 
-#### **Programming Languages**
+- **MahvaBridge and Mahva Agent.** Operations software for clinics, plus a WhatsApp assistant for their patients. It handles intake, consultations, e-prescriptions and billing.
+- **SPLASHBot** (Astra International). A chatbot for macroeconomic analysis on Gemini 1.5 Pro and 2.0. It answers questions using historical sales data down to the city level.
+- **TOBA.** A Transformer language model built from scratch in PyTorch and trained on Indonesian slang and informal conversation.
+- **Mechalens** (AICO). Generates and automates video content through the TikTok Business API and BytePlus ModelArk.
+- **Signify.** Real-time sign language recognition from hand gestures, with the mobile backend on GCP Cloud Run. Top 5 capstone at Bangkit Academy 2024.
+
+---
+
+### Tech stack
+
+#### Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
@@ -36,7 +43,7 @@ Experienced in architecting and delivering end-to-end AI applications, multimoda
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-#### **AI, LLM & Machine Learning**
+#### AI, LLM & Machine Learning
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
@@ -50,7 +57,7 @@ Experienced in architecting and delivering end-to-end AI applications, multimoda
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 </p>
 
-#### **Backend & API Development**
+#### Backend & API Development
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Go_Fiber-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go Fiber" />
@@ -61,7 +68,7 @@ Experienced in architecting and delivering end-to-end AI applications, multimoda
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
 </p>
 
-#### **Frontend & UI/UX**
+#### Frontend & UI/UX
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
@@ -72,7 +79,7 @@ Experienced in architecting and delivering end-to-end AI applications, multimoda
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
-#### **Databases, Cache & Search**
+#### Databases, Cache & Search
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -86,7 +93,7 @@ Experienced in architecting and delivering end-to-end AI applications, multimoda
   <img src="https://img.shields.io/badge/MinIO-C72C48?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO" />
 </p>
 
-#### **Cloud, DevOps & Data Engineering**
+#### Cloud, DevOps & Data Engineering
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP" />
@@ -101,28 +108,18 @@ Experienced in architecting and delivering end-to-end AI applications, multimoda
 
 ---
 
-### 🚀 Highlight Projects
+### Awards
 
-- 🏥 **MahvaBridge & Mahva Agent**: Unified healthcare operations platform and clinical WhatsApp AI assistant handling patient intake, consultations, e-prescriptions, and automated billing.
-- 📊 **SPLASHBot (Astra International)**: Enterprise macroeconomic analytical chatbot powered by Gemini 1.5 Pro / 2.0 with city-level historical sales reasoning.
-- 🇮🇩 **TOBA LLM**: Custom Transformer-based LLM engineered from scratch using PyTorch, specifically trained for Indonesian cultural slang and informal dialogue.
-- 🎥 **Mechalens (AICO)**: AI video automation and creative generation engine integrated with TikTok Business API and Byteplus ModelArk.
-- 🤟 **Signify**: Real-time hand gesture sign language recognition mobile backend on GCP Cloud Run (*Top 5 Bangkit Capstone*).
-
----
-
-### 🏆 Honors & Key Achievements
-
-- 🥉 **3rd Bronze Medalist** — Data Mining at **GEMASTIK 2024** (National, 1,000+ competitors)
-- 🥇 **1st Outstanding Student** — Highest Cumulative GPA (3.91) in Data Science, Telkom University
-- 🏆 **Top 5 Product Capstone** — Bangkit Academy 2024 by Google, GoTo, and Traveloka (out of 677 teams)
-- 🥇 **1st Winner** — Programming ML Predict on Kaggle at **ADIIP 2025**
-- 🥈 **2nd Winner** — Data Slayer 2 Machine Learning Competition (National, 250+ competitors)
-- 🥇 **Gold Medalist** — Indonesian Science Competition for Math (National, 1,000+ competitors)
+- Bronze medal (3rd place), Data Mining, GEMASTIK 2024. National, 1,000+ competitors.
+- 1st Outstanding Student, Data Science, Telkom University, for the highest cumulative GPA (3.91).
+- Top 5 product capstone out of 677 teams, Bangkit Academy 2024 (Google, GoTo, Traveloka).
+- 1st place, ML prediction on Kaggle, ADIIP 2025.
+- 2nd place, Data Slayer 2 machine learning competition. National, 250+ competitors.
+- Gold medal in math, Indonesian Science Competition. National, 1,000+ competitors.
 
 ---
 
-### 📊 GitHub Activity & Statistics
+### GitHub stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=akmalmzkki25&show_icons=true&theme=radical&rank_icon=github&hide_border=true" alt="Akmal's GitHub stats" height="175" />
@@ -136,5 +133,5 @@ Experienced in architecting and delivering end-to-end AI applications, multimoda
 ---
 
 <div align="center">
-  <sub>Open for exciting engineering challenges, AI collaborations, and tech talks. Let's connect!</sub>
+  <sub>Want to build something with AI together, or need a speaker for a tech talk? Email me at akmalm2003@gmail.com.</sub>
 </div>
