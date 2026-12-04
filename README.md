@@ -123,8 +123,8 @@ I studied Data Science at Telkom University and graduated summa cum laude with a
 ### GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akmalmzkki25&show_icons=true&theme=radical&rank_icon=github&hide_border=true" alt="Akmal's GitHub stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmalmzkki25&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" height="175" />
+  <img src="./profile/stats.svg" alt="Akmal's GitHub stats" height="175" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" height="175" />
 </div>
 
 <div align="center" style="margin-top: 10px;">
