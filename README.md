@@ -24,6 +24,7 @@ I studied Data Science at Telkom University and graduated summa cum laude with a
 ### Projects
 
 - **MahvaBridge and Mahva Agent.** Operations software for clinics, plus a WhatsApp assistant for their patients. It handles intake, consultations, e-prescriptions and billing.
+- **AI Research HOPE Reporting** (Siloam Hospitals). An agent system for data requests against HOPE, the hospital information system. It asks clarifying questions, writes and runs SQL over the ClickHouse warehouse, and returns the report. Built with LangGraph, FastAPI, Typesense and a Vue frontend.
 - **SPLASHBot** (Astra International). A chatbot for macroeconomic analysis on Gemini 1.5 Pro and 2.0. It answers questions using historical sales data down to the city level.
 - **TOBA.** A Transformer language model built from scratch in PyTorch and trained on Indonesian slang and informal conversation.
 - **Mechalens** (AICO). Generates and automates video content through the TikTok Business API and BytePlus ModelArk.
