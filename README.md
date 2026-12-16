@@ -1,138 +1,125 @@
-<div align="center">
-
-# Akmal Muzakki Bakir
-
-Full-stack AI engineer · Data scientist
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-akmalmzkki25.github.io-0052CC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akmalmzkki25.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-akmalmb-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akmalmb/)
-[![Email](https://img.shields.io/badge/Email-akmalm2003%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akmalm2003@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-akmalmzkki25-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akmalmzkki25)
-
-</div>
-
----
-
-### About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="Akmal Muzakki Bakir, AI engineer. Now at Qlip. Studied Data Science at Telkom University, GPA 3.91 of 4.00, summa cum laude." width="100%">
+</picture>
 
 I build AI software and ship it to real users. Most of my recent work is agents: multi-agent systems on Mastra, LangChain and MCP, and a WhatsApp assistant that talks to clinic patients. I also pre-train and fine-tune language models, including TOBA, which I wrote from scratch in PyTorch.
 
-I studied Data Science at Telkom University and graduated summa cum laude with a 3.91/4.00 GPA. I also give talks and mentor people in AI and data science communities.
+I studied Data Science at Telkom University and graduated summa cum laude. I give talks and mentor people in AI and data science communities.
 
----
+Read more at [akmalmzkki25.github.io](https://akmalmzkki25.github.io/), find me on [LinkedIn](https://www.linkedin.com/in/akmalmb/), or write to [akmalm2003@gmail.com](mailto:akmalm2003@gmail.com).
 
-### Projects
+## Now
 
-- **MahvaBridge and Mahva Agent.** Operations software for clinics, plus a WhatsApp assistant for their patients. It handles intake, consultations, e-prescriptions and billing.
-- **AI Research HOPE Reporting** (Siloam Hospitals). An agent system for data requests against HOPE, the hospital information system. It asks clarifying questions, writes and runs SQL over the ClickHouse warehouse, and returns the report. Built with LangGraph, FastAPI, Typesense and a Vue frontend.
-- **SPLASHBot** (Astra International). A chatbot for macroeconomic analysis on Gemini 1.5 Pro and 2.0. It answers questions using historical sales data down to the city level.
-- **TOBA.** A Transformer language model built from scratch in PyTorch and trained on Indonesian slang and informal conversation.
-- **Mechalens** (AICO). Generates and automates video content through the TikTok Business API and BytePlus ModelArk.
-- **Signify.** Real-time sign language recognition from hand gestures, with the mobile backend on GCP Cloud Run. Top 5 capstone at Bangkit Academy 2024.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/route-dark.svg">
+  <img src="./assets/route-light.svg" alt="MahvaBridge route: WhatsApp chat, booking, consultation, prescription, invoice, payment, shipping. Mahva Agent answers on WhatsApp and hands clinical questions and medication requests to a doctor." width="100%">
+</picture>
 
----
+At Qlip I built **MahvaBridge**, one system that runs a whole clinic. Operations used to be split across WhatsApp, spreadsheets and Airtable; now every step from the first chat to the courier happens in one place, on live patient data.
 
-### Tech stack
+- **Mahva Agent** runs on the clinic's WhatsApp lines, built on Mastra. It answers from a curated knowledge base and books consultations against doctor availability. Clinical questions and medication requests go to a doctor instead.
+- **Ad spend tied to revenue.** Meta Ads data is followed through leads, first consultation, first purchase and repeat orders, so the team sees ROAS and acquisition cost per campaign.
+- **An MCP server** gives outside AI agents access to clinic data under the same role-based rules as the web app.
 
-#### Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
+## Where I have worked
 
-#### AI, LLM & Machine Learning
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
+  <img src="./assets/work-light.svg" alt="Timeline from 2021 to 2026: Telkom University (2021 to 2025), Kalbe Nutritionals data engineer intern (2023), BRIN research assistant (2024 to 2025), Bangkit Academy cloud computing (2024), Astra International data intelligence (2025), BFI Technologies ML engineer (2025), BitHealth AI engineer (2025 to 2026), AICO full-stack AI engineer (2025 to 2026), Qlip full-stack AI native engineer (2026 to now)." width="100%">
+</picture>
 
-#### Backend & API Development
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Go_Fiber-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go Fiber" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-</p>
+## Selected projects
 
-#### Frontend & UI/UX
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fig-hope-dark.svg">
+  <img align="right" width="400" src="./assets/fig-hope-light.svg" alt="HOPE Reporting agent flow: question, clarify when the request is unclear, write SQL, run on ClickHouse, report.">
+</picture>
 
-#### Databases, Cache & Search
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/CockroachDB-6933FF?style=for-the-badge&logo=cockroachlabs&logoColor=white" alt="CockroachDB" />
-  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse" />
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logo=airplay&logoColor=white" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/MinIO-C72C48?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO" />
-</p>
+### HOPE Reporting
 
-#### Cloud, DevOps & Data Engineering
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Alibaba_Cloud-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="Alibaba Cloud" />
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow" />
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark" />
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+BitHealth, for Siloam Hospitals. An agent that answers data requests against HOPE, the hospital information system. It asks a clarifying question when the request is unclear, writes and runs SQL over the ClickHouse warehouse, and returns the report. Several agents share the work of reading the question and writing the SQL, with session memory across turns.
 
----
+LangGraph, FastAPI, Typesense, Redis, Vue
 
-### Awards
+<br clear="right">
 
-- Bronze medal (3rd place), Data Mining, GEMASTIK 2024. National, 1,000+ competitors.
-- 1st Outstanding Student, Data Science, Telkom University, for the highest cumulative GPA (3.91).
-- Top 5 product capstone out of 677 teams, Bangkit Academy 2024 (Google, GoTo, Traveloka).
-- 1st place, ML prediction on Kaggle, ADIIP 2025.
-- 2nd place, Data Slayer 2 machine learning competition. National, 250+ competitors.
-- Gold medal in math, Indonesian Science Competition. National, 1,000+ competitors.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fig-toba-dark.svg">
+  <img align="left" width="400" src="./assets/fig-toba-light.svg" alt="TOBA figure: the informal Indonesian sentence 'gue lagi gabut, mabar yuk' split into tokens, with arcs showing attention from the last token, drawn for illustration.">
+</picture>
 
----
+### TOBA
 
-### GitHub stats
+BFI Technologies. A Transformer language model I wrote from scratch in PyTorch and trained on Indonesian slang and informal conversation, the way people actually text. I built the dataset, the prompt schema and the training loop, and modified the architecture for colloquial Indonesian.
 
-<div align="center">
-  <img src="./profile/stats.svg" alt="Akmal's GitHub stats" height="175" />
-  <img src="./profile/top-langs.svg" alt="Top Languages" height="175" />
-</div>
+PyTorch
 
-<div align="center" style="margin-top: 10px;">
-  <img src="https://streak-stats.demolab.com/?user=akmalmzkki25&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
+<br clear="left">
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fig-plankton-dark.svg">
+  <img align="right" width="400" src="./assets/fig-plankton-light.svg" alt="PlanktoScan figure: drawn phytoplankton, one centric and one pennate diatom, each segmented with a mask and then classified.">
+</picture>
 
-<div align="center">
-  <sub>Want to build something with AI together, or need a speaker for a tech talk? Email me at akmalm2003@gmail.com.</sub>
-</div>
+### PlanktoScan
+
+BRIN. Phytoplankton identification from microscope images of Belitung waters, in two stages: segment each cell, then classify it. I compared DeepLabV3+, U-Net and SegNet for segmentation, and ViT, Swin, BigTransfer, RegNet and ConvNeXt for classification, including a fused transformer model. Prepared for journal publication.
+
+PyTorch, TensorFlow, FastAPI, Flask
+
+<br clear="right">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fig-signify-dark.svg">
+  <img align="left" width="400" src="./assets/fig-signify-light.svg" alt="Signify figure: the 21 hand landmarks MediaPipe finds in each camera frame, and the path from landmarks to a CNN classifier, autocorrect and text.">
+</picture>
+
+### Signify
+
+Bangkit Academy. Real-time sign language recognition on Android. MediaPipe finds the hand, a CNN reads the sign, and autocorrect fixes the sentence. It also teaches signing with videos and quizzes. Top 5 capstone out of 677 teams.
+
+MediaPipe, TensorFlow, FastAPI, Express, Cloud Run
+
+<br clear="left">
+
+### Also built
+
+- **SPLASHBot**, Astra International. A chatbot on Gemini 1.5 Pro and 2.0 for macroeconomic questions, answering from historical sales data down to the city level.
+- **Mechalens**, AICO. Text and images into short-form images and video, with batch generation, seed control and QRIS payments, built on BytePlus ModelArk.
+- **Saturnus**, AICO. An ads dashboard on the TikTok Business API with scheduled data pulls and AI daily summaries.
+- **TreSense**, hackathon. An agent that drafts replies to comments on video platforms and maps who talks to whom.
+- **Gas pipeline anomaly detection**, Telkom University. Seasonal decomposition and level-shift detection against LSTM and VAE-GAN models.
+
+## Record
+
+| Year | Result | Competition | Entrants |
+| ---: | --- | --- | ---: |
+| 2025 | 1st place | ML prediction on Kaggle, ADIIP | 900+ |
+| 2025 | Top 5 | Capstone, Bangkit Academy 2024 H2 | 677 teams |
+| 2025 | 1st outstanding student | Highest GPA in Data Science, Telkom University | |
+| 2024 | Bronze medal | Data Mining, GEMASTIK 2024 | 1,000+ |
+| 2024 | 2nd place | Data Slayer 2, machine learning | 250+ |
+| 2024 | 3rd place | Data science paper competition, ACTION UNESA | 80+ |
+| 2023 | Gold medal | Indonesian Science Competition, mathematics | 1,000+ |
+| 2023 | Gold medal | Olimpiade Sains Pemuda, mathematics | 1,000+ |
+
+I also speak and mentor: *Beyond the Model: Building Multimodal and Agentic AI* (2026), GEMASTIK preparation sessions at Telkom University and Veterantech (2025, 2026), the *Bikin AI Dari 0* workshop (2025), and Python for data science at Himikan Unpad (2024).
+
+## Tools
+
+**Languages:** Python, Go, TypeScript, JavaScript, Java, SQL  
+**Models and agents:** PyTorch, TensorFlow, Transformers, LangChain, LangGraph, Mastra, MCP, vLLM, LiteLLM, Gemini, OpenAI, OpenRouter  
+**Backend:** FastAPI, Go Fiber, NestJS, Express, Fastify, Flask, Spring Boot  
+**Frontend:** Next.js, React, Vue, TanStack Start, Tailwind, shadcn/ui  
+**Data:** PostgreSQL, ClickHouse, MongoDB, Redis, Typesense, Elasticsearch, Neo4j, ChromaDB, BigQuery, Airflow, Spark  
+**Infrastructure:** Docker, Google Cloud, AWS, Alibaba Cloud, BytePlus, GitHub Actions
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img src="./assets/activity-light.svg" alt="GitHub contributions per week over the last year, and the languages used in public repositories. Redrawn daily." width="100%">
+</picture>
+
+<sub>Want to build something with AI together, or need a speaker for a tech talk? Email me at [akmalm2003@gmail.com](mailto:akmalm2003@gmail.com). The plates on this page are drawn by [scripts in this repo](./scripts), set in Hanken Grotesk, Newsreader and IBM Plex Mono.</sub>
